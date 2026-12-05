@@ -8,6 +8,10 @@
 #include "FreeRTOSConfig.h"
 
 #define IRQ_ADC_PRIORITY   ((uint32_t)configLIBRARY_MAX_SYSCALL_INTERRUPT_PRIORITY + 0)
+#define IRQ_EXTI15_10_PRIORITY ((uint32_t)configLIBRARY_MAX_SYSCALL_INTERRUPT_PRIORITY + 0)
+
+#define IRQ_I2C1_EV_PRIORITY ((uint32_t)configLIBRARY_MAX_SYSCALL_INTERRUPT_PRIORITY +1);
+#define IRQ_TIM5_PRIORITY ((uint32_t)configLIBRARY_MAX_SYSCALL_INTERRUPT_PRIORITY +2);
 
 /**
  * @brief configures the priority levels for various types IRQs by setting up the priorities 

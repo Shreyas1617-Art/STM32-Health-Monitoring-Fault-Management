@@ -6,4 +6,11 @@
 void irq_set_priorities(void)
 {
     NVIC_SetPriority(ADC_IRQn, IRQ_ADC_PRIORITY);
+    NVIC_SetPriority(EXTI15_10_IRQn, IRQ_EXTI15_10_PRIORITY);
+
+    //Sensirion sensor and timer settings
+    NVIC_SetPriority(I2C1_EV_IRQn ,IRQ_I2C1_EV_PRIORITY);
+    NVIC_SetPriority(TIM5_IRQn , IRQ_TIM5_PRIORITY);
+
+    
 }

@@ -7,5 +7,16 @@
 
 #define USER_LED_PORT    GPIOA
 #define USER_LED_PIN     GPIO_PIN_5
+#define USER_BUTTON_PORT GPIOC
+#define USER_BUTTON_PIN  GPIO_PIN_13
+
+#define TEST_PIN         GPIOC
+#define TEST_PORT        GPIO_PIN_7
+
+//Sensirion sensors
+#define SENSIRION_SCL_PORT   GPIOB
+#define SENSIRION_SCL_PIN    GPIO_PIN_8
+#define SENSIRION_SDA_PORT   GPIOB
+#define SENSIRION_SDA_PIN    GPIO_PIN_9
 
 #endif /* FB2EA932_9EB6_4F9E_8A8E_4F9C8FA05E66 */
