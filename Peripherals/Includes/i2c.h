@@ -11,7 +11,7 @@
 #include <stdbool.h>
 
 #include "error.h"
-#include "FreeRTOSTasks.h"
+#include "FreeRTOS.h"
 #include "mcu.h"
 
 /**
@@ -238,7 +238,7 @@ error_t i2c_master_receive(I2C_TypeDef *i2c_instance, uint8_t device_address, ui
 #include <stdbool.h>
 
 #include "error.h"
-#include "FreeRTOSTasks.h"
+#include "FreeRTOS.h"
 #include "mcu.h"
 
 /**

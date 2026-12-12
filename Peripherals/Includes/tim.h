@@ -6,14 +6,17 @@
 
 #include "mcu.h"
 
-/**
- * @brief Configures TIM2 to generate periodic ADC trigger events.
- */
 void tim2_init(void);
 
 /**
- * @brief Initializes TIM5 for timing required by Sensirion sensor operations.
+ * @brief this function intialises timer clock based on senosrian sensor request
  */
 void timer5_init(void);
+
+/**
+ * @brief
+ */
+void timer5_delay_msec(uint32_t microsecond);
+
 
 #endif /* C194C5F2_04BA_49A4_B6EA_52F790B434A1 */

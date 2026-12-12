@@ -16,6 +16,10 @@
 #include "sensor.h"
 #include "interrupt.h"
 #include "interrupt.h"
+#include "modbus_slave.h"
+#include "system_events.h"
+
+EventGroupHandle_t event_group;
 
 /* Static function declarations */
 static void startup(void);
@@ -68,6 +72,14 @@ int main(void)
   // Create the startup task
   startup();
 
+  //DMA
+  dma_init();
+
+  //fram
+  fram_init();
+
+  
+
   // Start the FreeRTOS scheduler
   vTaskStartScheduler();
 
@@ -97,8 +109,15 @@ static void startup_task(void *param)
   // Start the System Health Monitor Task
   sys_health_monitor_task_start();
 
+  //Start Modbus Task
+  modbus_slave_tasks_start();
+
+  //system event update
+  system_event_group = xEventGroupCreate();
+  configASSERT(system_event_group != NULL);
+
   // Delete the startup task
-  vTaskDelete(NULL);
+  vTaskDelete(NULL);  
 }
 
 /**
