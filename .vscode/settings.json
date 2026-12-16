@@ -37,7 +37,18 @@
   "C_Cpp_Runner.warningsAsError": false,
   "C_Cpp_Runner.compilerArgs": [],
   "C_Cpp_Runner.linkerArgs": [],
-  "C_Cpp_Runner.includePaths": [],
+  "C_Cpp_Runner.includePaths": [
+    "Includes",
+    "CMSIS",
+    "Project_Include",
+    "FreeRTOS_Common/Include",
+    "RTOS/FreeRTOS/Source/include",
+    "RTOS/FreeRTOS/Source/portable/GCC/ARM_CM4F",
+    "Application_Tasks/Include",
+    "Peripherals/Includes",
+    "Components/Includes",
+    "middleware/Modbus/Inc"
+  ],
   "C_Cpp_Runner.includeSearch": [
     "*",
     "**/*"

@@ -3,7 +3,16 @@
     {
       "name": "windows-gcc-x64",
       "includePath": [
-        "${workspaceFolder}/**"
+        "${workspaceFolder}/Includes",
+        "${workspaceFolder}/CMSIS",
+        "${workspaceFolder}/Project_Include",
+        "${workspaceFolder}/FreeRTOS_Common/Include",
+        "${workspaceFolder}/RTOS/FreeRTOS/Source/include",
+        "${workspaceFolder}/RTOS/FreeRTOS/Source/portable/GCC/ARM_CM4F",
+        "${workspaceFolder}/Application_Tasks/Include",
+        "${workspaceFolder}/Peripherals/Includes",
+        "${workspaceFolder}/Components/Includes",
+        "${workspaceFolder}/middleware/Modbus/Inc"
       ],
       "compilerPath": "gcc",
       "cStandard": "${default}",
